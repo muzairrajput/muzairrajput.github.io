@@ -28,7 +28,11 @@ nav .links{display:flex;gap:18px;font-size:.92rem}
 nav .links a{color:var(--muted)}
 nav .links a:hover{color:var(--accent);text-decoration:none}
 #theme{background:var(--accent-soft);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer}
-header.hero{padding:72px 0 40px}
+header.hero{padding:72px 0 40px;display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}
+.contact-card{margin-top:8px}
+.contact-card h3{margin-bottom:12px}
+.contact-list span{display:block;font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.contact-list li{margin-bottom:12px;word-break:break-word}
 .hero h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.2;margin-bottom:8px}
 .hero .role{font-size:1.2rem;color:var(--accent);font-weight:600;margin-bottom:18px}
 .hero p{max-width:640px;color:var(--muted);font-size:1.05rem}
@@ -58,8 +62,8 @@ h2::after{content:"";display:block;width:44px;height:4px;border-radius:4px;backg
 .tag{display:inline-block;background:var(--accent-soft);border-radius:8px;padding:3px 10px;margin:0 6px 7px 0;font-size:.85rem}
 .edu p{margin-bottom:6px}
 .contact-list{list-style:none}
-.contact-list li{margin-bottom:8px}
 footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){header.hero{grid-template-columns:1fr}}
 @media(max-width:560px){nav .links{display:none}.hero{padding-top:46px}}
 </style>
 </head>
@@ -68,7 +72,7 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
   <div class="wrap">
     <strong>M. Uzair Rajput</strong>
     <div class="links">
-      <a href="#about">About</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#contact">Contact</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#research">Projects</a>
     </div>
     <button id="theme" aria-label="Toggle dark mode">Dark mode</button>
   </div>
@@ -76,6 +80,7 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
 
 <main class="wrap">
   <header class="hero" id="about">
+    <div class="hero-text">
     <h1>Muhammad Uzair Ahmed Rajput</h1>
     <div class="role">Senior Software Engineer</div>
     <p>Senior software engineer with 7+ years of experience building distributed, cloud-based systems in .NET, Java and Python. I have led engineering teams, and over the last two years I have built production AI agents and an MCP server that help enterprise customers test faster.</p>
@@ -90,6 +95,17 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
       <a class="btn" href="https://www.linkedin.com/in/muhammad-uzair-rajput-162a15155" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/muzairrajput" target="_blank" rel="noopener">GitHub</a>
     </div>
+  </div>
+    <aside class="card contact-card" id="contact">
+      <h3>Contact</h3>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:uzairrajput@live.com">uzairrajput@live.com</a></li>
+        <li><span>Phone</span><a href="tel:+17347739558">+1 (734) 773-9558</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/muhammad-uzair-rajput-162a15155" target="_blank" rel="noopener">muhammad-uzair-rajput</a></li>
+        <li><span>GitHub</span><a href="https://github.com/muzairrajput" target="_blank" rel="noopener">muzairrajput</a></li>
+        <li><span>Location</span>Allen, TX (open to relocate)</li>
+      </ul>
+    </aside>
   </header>
 
   <section id="impact">
@@ -164,7 +180,7 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
   <section id="research">
     <h2>Research and projects</h2>
     <div class="grid">
-      <div class="card"><h3 style="margin-bottom:8px">Privacy Preservation in ML</h3><p style="color:var(--muted)">M.S. thesis at Towson University: machine learning models that mitigate label-flipping attacks on training data, built on an analysis of model behavior under attack.</p></div>
+      <div class="card"><h3 style="margin-bottom:8px">Privacy Preservation in ML</h3><p style="color:var(--muted)">M.S. thesis at Towson University on detecting and mitigating label-flipping attacks. In this kind of data-poisoning attack, an adversary changes the labels of some training examples (for instance, marking a cat as a dog) so the trained model learns wrong patterns and performs worse. The thesis analyzed how models behave under such an attack and built machine learning models that stay reliable when part of the training data has been tampered with, which matters when training data comes from sources you cannot fully trust.</p></div>
       <div class="card"><h3 style="margin-bottom:8px">Sign Language Translator</h3><p style="color:var(--muted)">Mobile app that turns real-time gestures into English text using frame segmentation, OpenCV vectors and a Random Forest classifier.</p></div>
     </div>
   </section>
@@ -177,18 +193,6 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
     </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="card">
-      <p style="margin-bottom:12px">Based in Allen, TX, open to opportunities and happy to relocate or travel within the US.</p>
-      <ul class="contact-list">
-        <li>Email: <a href="mailto:uzairrajput@live.com">uzairrajput@live.com</a></li>
-        <li>Phone: <a href="tel:+17347739558">+1 (734) 773-9558</a></li>
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/muhammad-uzair-rajput-162a15155" target="_blank" rel="noopener">muhammad-uzair-rajput</a></li>
-        <li>GitHub: <a href="https://github.com/muzairrajput" target="_blank" rel="noopener">github.com/muzairrajput</a></li>
-      </ul>
-    </div>
-  </section>
 </main>
 
 <footer>&copy; <span id="yr"></span> Muhammad Uzair Ahmed Rajput</footer>
