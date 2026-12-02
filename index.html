@@ -62,6 +62,8 @@ h2::after{content:"";display:block;width:44px;height:4px;border-radius:4px;backg
 .tag{display:inline-block;background:var(--accent-soft);border-radius:8px;padding:3px 10px;margin:0 6px 7px 0;font-size:.85rem}
 .edu p{margin-bottom:6px}
 .contact-list{list-style:none}
+.letter p{margin-bottom:14px}
+.letter p:last-child{margin-bottom:0}
 footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem}
 @media(max-width:760px){header.hero{grid-template-columns:1fr}}
 @media(max-width:560px){nav .links{display:none}.hero{padding-top:46px}}
@@ -72,7 +74,7 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
   <div class="wrap">
     <strong>M. Uzair Rajput</strong>
     <div class="links">
-      <a href="#about">About</a><a href="#contact">Contact</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#research">Projects</a>
+      <a href="#about">About</a><a href="#contact">Contact</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#research">Projects</a><a href="#cover-letter">Cover letter</a>
     </div>
     <button id="theme" aria-label="Toggle dark mode">Dark mode</button>
   </div>
@@ -182,6 +184,17 @@ footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem
     <div class="grid">
       <div class="card"><h3 style="margin-bottom:8px">Privacy Preservation in ML</h3><p style="color:var(--muted)">M.S. thesis at Towson University on detecting and mitigating label-flipping attacks. In this kind of data-poisoning attack, an adversary changes the labels of some training examples (for instance, marking a cat as a dog) so the trained model learns wrong patterns and performs worse. The thesis analyzed how models behave under such an attack and built machine learning models that stay reliable when part of the training data has been tampered with, which matters when training data comes from sources you cannot fully trust.</p></div>
       <div class="card"><h3 style="margin-bottom:8px">Sign Language Translator</h3><p style="color:var(--muted)">Mobile app that turns real-time gestures into English text using frame segmentation, OpenCV vectors and a Random Forest classifier.</p></div>
+    </div>
+  </section>
+
+  <section id="cover-letter">
+    <h2>Cover letter</h2>
+    <div class="card letter">
+      <p>Dear Hiring Manager,</p>
+      <p>I am writing to express my interest in a Senior Software Engineer role with your team. I am a software engineer with 7+ years of experience building distributed, cloud-based systems in .NET, Java and Python, and I hold an M.S. in Computer Science from Towson University. I enjoy owning problems end to end, from gathering requirements and design through deployment and production support, and I work closely with customers and cross-functional teams to make sure what we build solves a real need.</p>
+      <p>At Snoonu, as Tech Lead, I led the design and deployment of a cloud-based Order Service and Operations Portal in .NET Core on Kubernetes, which cut operational costs by 28% and grew the order rate by 30%. I then split the service into vertical-based services, reducing order latency from 30 seconds to 14 seconds, and I led a team of 7 engineers through hiring, mentoring and performance management. At Sofy.ai, over the last two years, I have built production AI systems, including an agentic RAG pipeline that reduced customer QA effort from 40 to 15 hours per week, an LLM agent that saves each customer QA team about 7 hours a day by classifying test failures by root cause, an MCP server that lets customers test from their own LLM tools, and real-time device streaming on Azure that cut live view lag from 2 seconds to 800 milliseconds. Earlier, at TimeXperts, I built a Kafka-based call-out service that reduced shift allocation from 4 to 5 hours to 30 minutes for customers such as Capital One.</p>
+      <p>I learn quickly, communicate clearly, and take ownership of outcomes, and I would welcome the chance to bring that to your team. I am based in Allen, TX, and I am willing to relocate or travel within the United States as the role requires. Thank you for your time and consideration. I would be glad to discuss how I can contribute.</p>
+      <p>Sincerely,<br><strong>Muhammad Uzair Ahmed Rajput</strong></p>
     </div>
   </section>
 
